@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>湖南英语导游证全科目备考智能体</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>湖南英语导游证全科目备考智能体</h1>
+        <nav>
+            <ul>
+                <li class="nav-item active" data-target="guide-words">导游词</li>
+                <li class="nav-item" data-target="interview">面试问答</li>
+                <li class="nav-item" data-target="written-exam">笔试考点</li>
+                <li class="nav-item" data-target="question-bank">笔试题库</li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <!-- 导游词模块 -->
+        <section id="guide-words" class="module active">
+            <h2>导游词模块</h2>
+            <div class="guide-controls">
+                <select id="guide-select">
+                    <option value="0">岳麓山</option>
+                    <option value="1">橘子洲</option>
+                    <option value="2">韶山</option>
+                    <option value="3">岳阳楼</option>
+                    <option value="4">张家界国家森林公园</option>
+                    <option value="5">天门山</option>
+                    <option value="6">凤凰古城</option>
+                    <option value="7">南岳衡山</option>
+                    <option value="8">炎帝陵</option>
+                    <option value="9">东江湖</option>
+                </select>
+                <div class="play-controls">
+                    <button id="play-btn">播放</button>
+                    <button id="pause-btn">暂停</button>
+                    <button id="stop-btn">停止</button>
+                    <input type="range" id="speed-control" min="0.5" max="2" step="0.1" value="1">
+                    <span id="speed-value">1.0x</span>
+                </div>
+                <div class="display-controls">
+                    <label><input type="checkbox" id="hide-chinese"> 隐藏中文</label>
+                    <label><input type="checkbox" id="hide-english"> 隐藏英文</label>
+                    <label><input type="checkbox" id="single-loop"> 单句循环</label>
+                    <label><input type="checkbox" id="full-loop"> 全文循环</label>
+                </div>
+            </div>
+            <div id="guide-content" class="guide-content">
+                <!-- 导游词内容将通过JavaScript动态生成 -->
+            </div>
+        </section>
+        
+        <!-- 面试问答模块 -->
+        <section id="interview" class="module">
+            <h2>面试问答模块</h2>
+            <div class="interview-controls">
+                <select id="scene-select">
+                    <option value="all">全部场景</option>
+                    <option value="scenic">景点讲解</option>
+                    <option value="emergency">应急处理</option>
+                    <option value="service">服务规范</option>
+                    <option value="policy">政策法规</option>
+                    <option value="comprehensive">综合素养</option>
+                </select>
+                <button id="random-question-btn">随机抽题</button>
+                <label><input type="checkbox" id="hide-answer"> 隐藏中文解析</label>
+            </div>
+            <div id="question-display" class="question-display">
+                <!-- 问题将通过JavaScript动态生成 -->
+            </div>
+        </section>
+        
+        <!-- 笔试考点模块 -->
+        <section id="written-exam" class="module">
+            <h2>笔试考点模块</h2>
+            <div class="exam-categories">
+                <div class="category">
+                    <h3 class="category-title">导游业务</h3>
+                    <div class="category-content">
+                        <!-- 考点内容将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+                <div class="category">
+                    <h3 class="category-title">政策法规</h3>
+                    <div class="category-content">
+                        <!-- 考点内容将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+                <div class="category">
+                    <h3 class="category-title">全国导游基础知识</h3>
+                    <div class="category-content">
+                        <!-- 考点内容将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+                <div class="category">
+                    <h3 class="category-title">湖南导游基础知识</h3>
+                    <div class="category-content">
+                        <!-- 考点内容将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 笔试题库模块 -->
+        <section id="question-bank" class="module">
+            <h2>笔试题库模块</h2>
+            <div class="bank-controls">
+                <button id="submit-answers">提交答案</button>
+                <button id="reset-questions">重置题库</button>
+            </div>
+            <div id="questions-container" class="questions-container">
+                <!-- 题目将通过JavaScript动态生成 -->
+            </div>
+            <div id="result-display" class="result-display">
+                <!-- 结果将通过JavaScript动态生成 -->
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>湖南英语导游证全科目备考智能体 &copy; 2026</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
